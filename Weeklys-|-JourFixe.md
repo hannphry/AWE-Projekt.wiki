@@ -1,1 +1,9 @@
-2022-04-28:
+### 2022-04-28:
+
+Ersten Überlegungen angucken, mögliche first steps
+
+13 APIs aufteilen auf uns. 
+- APIS angucken, kategorisieren und 
+
+
+Wie handeln wir Aufgaben?
