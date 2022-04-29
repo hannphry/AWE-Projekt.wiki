@@ -120,6 +120,7 @@ https://openservice-test.vrr.de/static03/XML_DM_REQUEST?place_dm=Gelsenkirchen&p
 ![image](https://user-images.githubusercontent.com/34376440/165908989-15e1fac3-81d8-491e-ba50-9b56404622d2.png)
 
 ### Kategorien
+Es lassen sich Infos zu folgenden Punkten ermitteln:
 Datum & Uhrzeit, Haltepunkte, Linien, Stops, Routen, Pendlerfahrplan, Abfahrtsmonitor, Aushangfahrplan, aktuelle Meldungen
 
 ### Schwierigkeiten
