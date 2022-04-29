@@ -25,16 +25,7 @@ Get information about locations matching the given name or name fragment
 curl -X GET --header "Accept: application/json" --header "Authorization: Bearer a001ff8eb0c4961ecdd871b73d9a6a1a" "https://api.deutschebahn.com/fahrplan-plus/v1/location/M%C3%BCnster"
 liefert Informationen zum übergebenen Suchstring
 
-{
-  "locations": [
-    {
-      "name": "string",  // Name der Station
-      "lon": 0,		     // Längengrad	
-      "lat": 0,			 // Breitengrad
-      "id": "string"	 // eindeutige Id
-    }
-  ]
-}
+![grafik](https://user-images.githubusercontent.com/83820765/165903051-1608e5a5-141f-43d7-b216-8050792eed73.png)
 
 {
     "name": "Münster(Westf)Hbf",
