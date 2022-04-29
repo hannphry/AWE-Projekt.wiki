@@ -12,3 +12,9 @@ Wie handeln wir Aufgaben?
 # 2022-04-30:
 * Bahnhofs-Ranking anhand von Durchschnitts-Verzögerungsdaten
 * Station der Woche
+
+Kruse Ideen:
+* Streckenbezogene Auswertungen
+* Wie viele Leute sind in einem Bahnhof zu welchen Zeiten?
+* Evakuierungspläne bei Brand zu verschiedenen Uhrzeiten und Personenanzahlen
+* Probleme, Lessons Learned usw. mitschreiben
