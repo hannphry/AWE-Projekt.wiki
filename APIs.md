@@ -34,122 +34,34 @@ liefert Informationen zum übergebenen Suchstring
 
 liefert zu einer übergebenen location-Id und Datum die Ankunftszeiten
 curl -X GET --header "Accept: application/json" --header "Authorization: Bearer a001ff8eb0c4961ecdd871b73d9a6a1a" "https://api.deutschebahn.com/fahrplan-plus/v1/arrivalBoard/8000263?date=2022-04-29"
-{
-  "boards": [
-    {
-      "name": "string",			// Name des Zugs
-      "type": "string",			// Zugtyp
-      "boardId": "string",		// enspricht der location-Id
-      "stopId": "string",		// enspricht der location-Id
-      "dateTime": "string",		// Datumsparameter
-      "origin": "string",		// Abfahrtbahnhof
-      "track": "string",		// Gleis der Ankunft
-      "detailsId": "string"		// Id für journeyDetails ->
-    }
-  ]
-}
 
-{
-    "name": "ICE 920",
-    "type": "ICE",
-    "boardId": 8000263,
-    "stopId": 8000263,
-    "stopName": "Münster&#x0028;Westf&#x0029;Hbf",
-    "dateTime": "2022-04-29T04:13",
-    "origin": "Frankfurt&#x0028;Main&#x0029;Hbf",
-    "track": "3",
-    "detailsId": "362538%2F124564%2F162702%2F39495%2F80%3fstation_evaId%3D8000263"
-  }
+![grafik](https://user-images.githubusercontent.com/83820765/165903213-15273740-6407-498d-9635-9bbb68fce3bc.png)
+
+
+![grafik](https://user-images.githubusercontent.com/83820765/165903261-7853aac5-6dc4-43bf-91d3-1d7d84c5d66a.png)
 
 ### deparatureBoard
 
 liefert zu einer übergebenen location-Id und Datum die Abfahrtszeiten
 curl -X GET --header "Accept: application/json" --header "Authorization: Bearer a001ff8eb0c4961ecdd871b73d9a6a1a" "https://api.deutschebahn.com/fahrplan-plus/v1/departureBoard/8000263?date=2022-04-29"
-{
-  "boards": [
-    {
-      "name": "string",
-      "type": "string",
-      "boardId": "string",
-      "stopId": "string",
-      "dateTime": "string",			// enthält die genaue Uhrzeit der Abfahrt
-      "origin": "string",			// Name des Bahnhofs der übergebenen Id
-      "track": "string",			// Abfahrtsgleis
-      "detailsId": "string"			// Id für journeyDetails ->
-    }
-  ]
-}
 
-{
-    "name": "IC 2208",
-    "type": "IC",
-    "boardId": 8000263,
-    "stopId": 8000263,
-    "stopName": "Münster&#x0028;Westf&#x0029;Hbf",
-    "dateTime": "2022-04-29T07:29",
-    "track": "12",
-    "detailsId": "757515%2F254112%2F941210%2F218100%2F80%3fstation_evaId%3D8000263"
-}
+
+![grafik](https://user-images.githubusercontent.com/83820765/165903329-87dd801a-9efd-4b36-8648-1a114f25e537.png)
+
+
+![grafik](https://user-images.githubusercontent.com/83820765/165903375-5a6e7cbb-5851-4449-91a5-10cf8490f8d6.png)
 
 
 ### journeyDetails
 
 liefert zu einer übergebenen detailsId den Fahrplan des Zuges
 curl -X GET --header "Accept: application/json" --header "Authorization: Bearer a001ff8eb0c4961ecdd871b73d9a6a1a" "https://api.deutschebahn.com/fahrplan-plus/v1/journeyDetails/99645%252F38380%252F585290%252F259430%252F80%253fstation_evaId%253D8000263"
-{
-  "train_locs": [
-    {
-      "stopId": "string",
-      "stopName": "string",
-      "lat": 0,
-      "lon": 0,
-      "arrTime": "string",
-      "depTime": "string",
-      "train": "string",
-      "type": "string",
-      "operator": "string"
-    }
-  ]
-}
 
- // Beispiel eines Stopps:
- {
-    "stopId": 8002553,
-    "stopName": "Hamburg-Altona",
-    "lat": "53.552697",
-    "lon": "9.935175",
-    "depTime": "06:29",
-    "train": "EC 9",
-    "type": "EC",
-    "operator": "DB",
-    "notes": [
-      {
-        "key": "PF",
-        "priority": "200",
-        "text": "Please wear an FFP2 mask. You are legally required to do so"
-      },
-      {
-        "key": "3G",
-        "priority": "205",
-        "text": "Nationwide «3G» rule applies on trains: valid proof must be presented"
-      },
-      {
-        "key": "G ",
-        "priority": "260",
-        "text": "Number of bicycles conveyed limited"
-      },
-      {
-        "key": "FR",
-        "priority": "260",
-        "text": "Bicycles conveyed - subject to reservation"
-      },
-      {
-        "key": "BR",
-        "priority": "450",
-        "text": "Bordrestaurant"
-      }
-    ]
-  }
+![grafik](https://user-images.githubusercontent.com/83820765/165903523-8faa5a04-707b-40a6-84ac-743755f15e41.png)
+
+
+Beispiel eines Stopps:
+![grafik](https://user-images.githubusercontent.com/83820765/165903462-ab6809d3-bfe1-42cb-ac29-245ec2907bfb.png)
 
 
 # 04 Timetables
