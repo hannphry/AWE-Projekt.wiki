@@ -22,8 +22,11 @@ von Hendrik
 ### Location
 
 Get information about locations matching the given name or name fragment
+
 curl -X GET --header "Accept: application/json" --header "Authorization: Bearer a001ff8eb0c4961ecdd871b73d9a6a1a" "https://api.deutschebahn.com/fahrplan-plus/v1/location/M%C3%BCnster"
+
 liefert Informationen zum übergebenen Suchstring
+
 
 ![grafik](https://user-images.githubusercontent.com/83820765/165903051-1608e5a5-141f-43d7-b216-8050792eed73.png)
 
@@ -46,6 +49,7 @@ liefert zu einer übergebenen location-Id und Datum die Abfahrtszeiten
 curl -X GET --header "Accept: application/json" --header "Authorization: Bearer a001ff8eb0c4961ecdd871b73d9a6a1a" "https://api.deutschebahn.com/fahrplan-plus/v1/departureBoard/8000263?date=2022-04-29"
 
 
+
 ![grafik](https://user-images.githubusercontent.com/83820765/165903329-87dd801a-9efd-4b36-8648-1a114f25e537.png)
 
 
@@ -55,6 +59,7 @@ curl -X GET --header "Accept: application/json" --header "Authorization: Bearer 
 ### journeyDetails
 
 liefert zu einer übergebenen detailsId den Fahrplan des Zuges
+
 curl -X GET --header "Accept: application/json" --header "Authorization: Bearer a001ff8eb0c4961ecdd871b73d9a6a1a" "https://api.deutschebahn.com/fahrplan-plus/v1/journeyDetails/99645%252F38380%252F585290%252F259430%252F80%253fstation_evaId%253D8000263"
 
 ![grafik](https://user-images.githubusercontent.com/83820765/165903523-8faa5a04-707b-40a6-84ac-743755f15e41.png)
