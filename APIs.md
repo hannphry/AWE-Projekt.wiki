@@ -27,12 +27,7 @@ liefert Informationen zum übergebenen Suchstring
 
 ![grafik](https://user-images.githubusercontent.com/83820765/165903051-1608e5a5-141f-43d7-b216-8050792eed73.png)
 
-{
-    "name": "Münster(Westf)Hbf",
-    "lon": 7.635716,
-    "lat": 51.956563,
-    "id": 8000263
-}
+![grafik](https://user-images.githubusercontent.com/83820765/165903104-b23e2013-7691-4d6e-9e00-f5dadbf85ebf.png)
 
 
 ### arrivalBoard
