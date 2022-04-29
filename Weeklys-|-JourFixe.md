@@ -18,3 +18,9 @@ Kruse Ideen:
 * Wie viele Leute sind in einem Bahnhof zu welchen Zeiten?
 * Evakuierungspläne bei Brand zu verschiedenen Uhrzeiten und Personenanzahlen
 * Probleme, Lessons Learned usw. mitschreiben
+
+Lessons Learned:
+* Ersten Tests mit dem Backend
+* Bahnhof Interface erstellt
+* NestJS Laufzeitumgebung läuft bei allen Projektteilnehmern
+* Einige APIs konnten herausgefiltert, oder näher untersucht werden
