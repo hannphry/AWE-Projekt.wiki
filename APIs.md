@@ -6,13 +6,8 @@ https://developer.deutschebahn.com/store/apis/list?page=1
 ## Zusammenfassung
 ## Beispiel-Calls
 ### Kategorien
-### Schwerigikeiten
+### Schwierigkeiten
 
-# API 02
-## Beispiel-Calls
-### Kategorien
-### Schwerigikeiten
-## Tests
 # 03 Fahrplan
 von Hendrik
 ## Informationen
@@ -122,8 +117,12 @@ Eine API mit der alle relevanten Daten zum ÖPNV ermittelt werden können
 ## Beispiel-Calls
 ### aktuelle Meldungen:
 http://openservice-test.vrr.de/static03/XML_ADDINFO_REQUEST?outputFormat=XML&fitlerPublicationStatus=current
+![image](https://user-images.githubusercontent.com/34376440/165907843-046394b6-15d8-408b-9c6e-c3b6d0fa302c.png)
+
 ### Daten zum Gelsenkirchener Hbf
-https://openservice-test.vrr.de/static03/XML_DM_REQUEST?&place_dm=Gelsenkirchen&placeState_dm=empty&type_dm=stop&name_dm=Hbf
+https://openservice-test.vrr.de/static03/XML_DM_REQUEST?place_dm=Gelsenkirchen&placeState_dm=empty&type_dm=stop&name_dm=Hbf
+![image](https://user-images.githubusercontent.com/34376440/165907936-fb991fae-caa2-4a04-8f93-33ea67e559bf.png)
+
 ### Kategorien
 Datum & Uhrzeit, Haltepunkte, Linien, Stops, Routen, Pendlerfahrplan, Abfahrtsmonitor, Aushangfahrplan, aktuelle Meldungen
 ### Schwierigkeiten
