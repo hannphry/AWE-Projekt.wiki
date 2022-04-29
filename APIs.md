@@ -2,13 +2,7 @@ Dokumentation aller APIs
 
 https://developer.deutschebahn.com/store/apis/list?page=1
 
-# Fahrplan 
-## Zusammenfassung
-## Beispiel-Calls
-### Kategorien
-### Schwierigkeiten
-
-# 03 Fahrplan
+# 01 Fahrplan
 von Hendrik
 ## Informationen
 
@@ -65,7 +59,7 @@ Beispiel eines Stopps:
 ![grafik](https://user-images.githubusercontent.com/83820765/165903462-ab6809d3-bfe1-42cb-ac29-245ec2907bfb.png)
 
 
-# 04 Timetables
+# 02 Timetables
 von Hannes
 ## Informationen
 * 20 calls pro Minute erlaubt
@@ -109,11 +103,13 @@ Recent changes are updated every 30s as well and should be cached for that perio
 https://api.deutschebahn.com/timetables/v1/rchg/8011160
 ![image](https://user-images.githubusercontent.com/50337362/165890189-7605ef96-8ca2-4a98-a991-07f0b0978b01.png)
 
-# 05 StaDa Station Daten
+# 03 StaDa Station Daten
 
-# Open Data ÖPNV
+# 04 Open Data ÖPNV
+von Thorben
 ## Zusammenfassung
 Eine API mit der alle relevanten Daten zum ÖPNV ermittelt werden können
+https://www.opendata-oepnv.de/ht/de/api
 ## Beispiel-Calls
 ### aktuelle Meldungen:
 http://openservice-test.vrr.de/static03/XML_ADDINFO_REQUEST?outputFormat=XML&fitlerPublicationStatus=current
