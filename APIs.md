@@ -115,3 +115,17 @@ https://api.deutschebahn.com/timetables/v1/rchg/8011160
 ![image](https://user-images.githubusercontent.com/50337362/165890189-7605ef96-8ca2-4a98-a991-07f0b0978b01.png)
 
 # 05 StaDa Station Daten
+
+# Open Data ÖPNV
+## Zusammenfassung
+Eine API mit der alle relevanten Daten zum ÖPNV ermittelt werden können
+## Beispiel-Calls
+### aktuelle Meldungen:
+http://openservice-test.vrr.de/static03/XML_ADDINFO_REQUEST?outputFormat=XML&fitlerPublicationStatus=current
+### Daten zum Gelsenkirchener Hbf
+https://openservice-test.vrr.de/static03/XML_DM_REQUEST?&place_dm=Gelsenkirchen&placeState_dm=empty&type_dm=stop&name_dm=Hbf
+### Kategorien
+Datum & Uhrzeit, Haltepunkte, Linien, Stops, Routen, Pendlerfahrplan, Abfahrtsmonitor, Aushangfahrplan, aktuelle Meldungen
+### Schwierigkeiten
+Muss über bereitgestellten Test-Server ausgeführt werden
+Lösung: Daten regelmäßig in DB schreiben und von dort abrufen
