@@ -10,3 +10,5 @@ Wie handeln wir Aufgaben?
 
 
 # 2022-04-30:
+* Bahnhofs-Ranking anhand von Durchschnitts-Verzögerungsdaten
+* Station der Woche
