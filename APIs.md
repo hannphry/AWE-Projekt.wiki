@@ -19,5 +19,4 @@ von Hannes
 ## Informationen
 20 calls pro Minute erlaubt
 Token kann mitbenutzt werden
-Link für Stationsdaten der Deutschen Bahn (unabhängig von den APIs) 
-https://data.deutschebahn.com/dataset/data-stationsdaten.html
+Link für Stationsdaten der Deutschen Bahn (unabhängig von den APIs): https://data.deutschebahn.com/dataset/data-stationsdaten.html
