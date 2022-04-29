@@ -13,6 +13,158 @@ https://developer.deutschebahn.com/store/apis/list?page=1
 ### Kategorien
 ### Schwerigikeiten
 ## Tests
+# 03 Fahrplan
+von Hendrik
+## Informationen
+
+## Beispielcalls
+
+### Location
+
+Get information about locations matching the given name or name fragment
+curl -X GET --header "Accept: application/json" --header "Authorization: Bearer a001ff8eb0c4961ecdd871b73d9a6a1a" "https://api.deutschebahn.com/fahrplan-plus/v1/location/M%C3%BCnster"
+liefert Informationen zum übergebenen Suchstring
+
+{
+  "locations": [
+    {
+      "name": "string",  // Name der Station
+      "lon": 0,		     // Längengrad	
+      "lat": 0,			 // Breitengrad
+      "id": "string"	 // eindeutige Id
+    }
+  ]
+}
+
+{
+    "name": "Münster(Westf)Hbf",
+    "lon": 7.635716,
+    "lat": 51.956563,
+    "id": 8000263
+}
+
+
+### arrivalBoard
+
+liefert zu einer übergebenen location-Id und Datum die Ankunftszeiten
+curl -X GET --header "Accept: application/json" --header "Authorization: Bearer a001ff8eb0c4961ecdd871b73d9a6a1a" "https://api.deutschebahn.com/fahrplan-plus/v1/arrivalBoard/8000263?date=2022-04-29"
+{
+  "boards": [
+    {
+      "name": "string",			// Name des Zugs
+      "type": "string",			// Zugtyp
+      "boardId": "string",		// enspricht der location-Id
+      "stopId": "string",		// enspricht der location-Id
+      "dateTime": "string",		// Datumsparameter
+      "origin": "string",		// Abfahrtbahnhof
+      "track": "string",		// Gleis der Ankunft
+      "detailsId": "string"		// Id für journeyDetails ->
+    }
+  ]
+}
+
+{
+    "name": "ICE 920",
+    "type": "ICE",
+    "boardId": 8000263,
+    "stopId": 8000263,
+    "stopName": "Münster&#x0028;Westf&#x0029;Hbf",
+    "dateTime": "2022-04-29T04:13",
+    "origin": "Frankfurt&#x0028;Main&#x0029;Hbf",
+    "track": "3",
+    "detailsId": "362538%2F124564%2F162702%2F39495%2F80%3fstation_evaId%3D8000263"
+  }
+
+### deparatureBoard
+
+liefert zu einer übergebenen location-Id und Datum die Abfahrtszeiten
+curl -X GET --header "Accept: application/json" --header "Authorization: Bearer a001ff8eb0c4961ecdd871b73d9a6a1a" "https://api.deutschebahn.com/fahrplan-plus/v1/departureBoard/8000263?date=2022-04-29"
+{
+  "boards": [
+    {
+      "name": "string",
+      "type": "string",
+      "boardId": "string",
+      "stopId": "string",
+      "dateTime": "string",			// enthält die genaue Uhrzeit der Abfahrt
+      "origin": "string",			// Name des Bahnhofs der übergebenen Id
+      "track": "string",			// Abfahrtsgleis
+      "detailsId": "string"			// Id für journeyDetails ->
+    }
+  ]
+}
+
+{
+    "name": "IC 2208",
+    "type": "IC",
+    "boardId": 8000263,
+    "stopId": 8000263,
+    "stopName": "Münster&#x0028;Westf&#x0029;Hbf",
+    "dateTime": "2022-04-29T07:29",
+    "track": "12",
+    "detailsId": "757515%2F254112%2F941210%2F218100%2F80%3fstation_evaId%3D8000263"
+}
+
+
+### journeyDetails
+
+liefert zu einer übergebenen detailsId den Fahrplan des Zuges
+curl -X GET --header "Accept: application/json" --header "Authorization: Bearer a001ff8eb0c4961ecdd871b73d9a6a1a" "https://api.deutschebahn.com/fahrplan-plus/v1/journeyDetails/99645%252F38380%252F585290%252F259430%252F80%253fstation_evaId%253D8000263"
+{
+  "train_locs": [
+    {
+      "stopId": "string",
+      "stopName": "string",
+      "lat": 0,
+      "lon": 0,
+      "arrTime": "string",
+      "depTime": "string",
+      "train": "string",
+      "type": "string",
+      "operator": "string"
+    }
+  ]
+}
+
+ // Beispiel eines Stopps:
+ {
+    "stopId": 8002553,
+    "stopName": "Hamburg-Altona",
+    "lat": "53.552697",
+    "lon": "9.935175",
+    "depTime": "06:29",
+    "train": "EC 9",
+    "type": "EC",
+    "operator": "DB",
+    "notes": [
+      {
+        "key": "PF",
+        "priority": "200",
+        "text": "Please wear an FFP2 mask. You are legally required to do so"
+      },
+      {
+        "key": "3G",
+        "priority": "205",
+        "text": "Nationwide «3G» rule applies on trains: valid proof must be presented"
+      },
+      {
+        "key": "G ",
+        "priority": "260",
+        "text": "Number of bicycles conveyed limited"
+      },
+      {
+        "key": "FR",
+        "priority": "260",
+        "text": "Bicycles conveyed - subject to reservation"
+      },
+      {
+        "key": "BR",
+        "priority": "450",
+        "text": "Bordrestaurant"
+      }
+    ]
+  }
+
 
 # 04 Timetables
 von Hannes
