@@ -13,3 +13,9 @@ https://developer.deutschebahn.com/store/apis/list?page=1
 ### Kategorien
 ### Schwerigikeiten
 ## Tests
+
+# 04 Timetables
+von Hannes
+## Informationen
+20 calls pro Minute erlaubt
+Token kann mitbenutzt werden
