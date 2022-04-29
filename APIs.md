@@ -17,6 +17,6 @@ https://developer.deutschebahn.com/store/apis/list?page=1
 # 04 Timetables
 von Hannes
 ## Informationen
-20 calls pro Minute erlaubt
-Token kann mitbenutzt werden
+20 calls pro Minute erlaubt /n
+Token kann mitbenutzt werden /n
 Link für Stationsdaten der Deutschen Bahn (unabhängig von den APIs): https://data.deutschebahn.com/dataset/data-stationsdaten.html
