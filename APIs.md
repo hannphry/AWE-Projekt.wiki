@@ -121,6 +121,10 @@ https://openservice-test.vrr.de/static03/XML_DM_REQUEST?place_dm=Gelsenkirchen&p
 
 ### Kategorien
 Datum & Uhrzeit, Haltepunkte, Linien, Stops, Routen, Pendlerfahrplan, Abfahrtsmonitor, Aushangfahrplan, aktuelle Meldungen
+
 ### Schwierigkeiten
 Muss über bereitgestellten Test-Server ausgeführt werden
 Lösung: Daten regelmäßig in DB schreiben und von dort abrufen
+
+### Schnittstellen-Dokumentation
+https://www.opendata-oepnv.de/fileadmin/Dokumentationen_etc/VRR/VRR_20181119_Dokumentation_XML_Schnittstelle_V1.3.pdf
