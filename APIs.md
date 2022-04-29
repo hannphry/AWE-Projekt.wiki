@@ -61,6 +61,7 @@ curl -X GET --header "Accept: application/json" --header "Authorization: Bearer 
 
 
 Beispiel eines Stopps:
+
 ![grafik](https://user-images.githubusercontent.com/83820765/165903462-ab6809d3-bfe1-42cb-ac29-245ec2907bfb.png)
 
 
