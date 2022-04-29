@@ -117,7 +117,7 @@ http://openservice-test.vrr.de/static03/XML_ADDINFO_REQUEST?outputFormat=XML&fit
 
 ### Daten zum Gelsenkirchener Hbf
 https://openservice-test.vrr.de/static03/XML_DM_REQUEST?place_dm=Gelsenkirchen&placeState_dm=empty&type_dm=stop&name_dm=Hbf
-![image](https://user-images.githubusercontent.com/34376440/165907936-fb991fae-caa2-4a04-8f93-33ea67e559bf.png)
+![image](https://user-images.githubusercontent.com/34376440/165908989-15e1fac3-81d8-491e-ba50-9b56404622d2.png)
 
 ### Kategorien
 Datum & Uhrzeit, Haltepunkte, Linien, Stops, Routen, Pendlerfahrplan, Abfahrtsmonitor, Aushangfahrplan, aktuelle Meldungen
