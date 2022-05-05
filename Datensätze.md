@@ -10,7 +10,7 @@ von Max
 
 https://data.deutschebahn.com/dataset/data-haltestellen.html
 
-Liefert Daten zu zu deutschen Haltestellen:
+Liefert Daten zu deutschen Haltestellen:
 
 -Haltestellen-ID (EVA-Nummer)
 
