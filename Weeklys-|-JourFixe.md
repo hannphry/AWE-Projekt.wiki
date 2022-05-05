@@ -24,3 +24,5 @@ Lessons Learned:
 * Bahnhof Interface erstellt
 * NestJS Laufzeitumgebung läuft bei allen Projektteilnehmern
 * Einige APIs konnten herausgefiltert, oder näher untersucht werden
+
+# 2022-05-05:
