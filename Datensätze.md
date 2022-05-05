@@ -11,13 +11,21 @@ von Max
 https://data.deutschebahn.com/dataset/data-haltestellen.html
 
 Liefert Daten zu zu deutschen Haltestellen:
+
 -Haltestellen-ID (EVA-Nummer)
+
 -Haltestellenkürzel
+
 -IFOPT-Nummer (internationale ID von ÖPNV-Haltestellen)
+
 -Name des Bahnhofs
+
 -Art des Verkehrs (RV, FV oder DPN)
+
 -Koordinaten
+
 -Betreibendes Verkehrsunternehmen
+
 -Betreibernummer
 
 Mehr als 6500 Datensätze verfügbar in CSV-Format.
