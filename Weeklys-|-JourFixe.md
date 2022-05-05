@@ -41,3 +41,7 @@ Lessons Learned:
 <img width="821" alt="image" src="https://user-images.githubusercontent.com/50337362/166998896-94421bb4-f857-4397-8e8c-94a9dfa178f2.png">
 <img width="456" alt="image" src="https://user-images.githubusercontent.com/50337362/167000551-199dcff8-b440-44bd-a66e-5caa7cc0bd1f.png">
 <img width="366" alt="image" src="https://user-images.githubusercontent.com/50337362/167000712-8303accd-163b-47b6-b7b5-556d38322b3b.png">
+
+***
+Plan morgen:
+* 
