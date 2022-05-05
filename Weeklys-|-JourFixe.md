@@ -44,4 +44,7 @@ Lessons Learned:
 
 ***
 Plan morgen:
-* 
+* Ausschlafen
+* Datenbank aufsetzen
+* Ideen für Datenstrukturen sammeln, welche Themenblöcke
+* Erste Daten in die Datenbank schreiben
