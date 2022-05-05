@@ -104,6 +104,129 @@ https://api.deutschebahn.com/timetables/v1/rchg/8011160
 ![image](https://user-images.githubusercontent.com/50337362/165890189-7605ef96-8ca2-4a98-a991-07f0b0978b01.png)
 
 # 03 StaDa Station Daten
+##Zusammenfassung
+Übersicht über alle 5400 Stationen in Deutschland:
+## Beispiel-Calls:
+### Alle Bahnhöfe und Stationen:
+`{
+            "number": 1,
+            "name": "Aachen Hbf",
+            "mailingAddress": {
+                "city": "Aachen",
+                "zipcode": "52064",
+                "street": "Bahnhofstr,  2a"
+            },
+            "category": 2,
+            "priceCategory": 2,
+            "hasParking": true,
+            "hasBicycleParking": true,
+            "hasLocalPublicTransport": true,
+            "hasPublicFacilities": true,
+            "hasLockerSystem": true,
+            "hasTaxiRank": true,
+            "hasTravelNecessities": true,
+            "hasSteplessAccess": "yes",
+            "hasMobilityService": "Ja, um Voranmeldung unter 030 65 21 28 88 (Ortstarif) wird gebeten",
+            "hasWiFi": true,
+            "hasTravelCenter": true,
+            "hasRailwayMission": true,
+            "hasDBLounge": false,
+            "hasLostAndFound": true,
+            "hasCarRental": false,
+            "federalState": "Nordrhein-Westfalen",
+            "regionalbereich": {
+                "number": 4,
+                "name": "RB West",
+                "shortName": "RB West"
+            },
+            "aufgabentraeger": {
+                "shortName": "NVR",
+                "name": "Zweckverband Nahverkehr Rheinland GmbH"
+            },
+            "localServiceStaff": {
+                "availability": {
+                    "monday": {
+                        "fromTime": "00:00",
+                        "toTime": "24:00"
+                    },
+                    "tuesday": {
+                        "fromTime": "00:00",
+                        "toTime": "24:00"
+                    },
+                    "wednesday": {
+                        "fromTime": "00:00",
+                        "toTime": "24:00"
+                    },
+                    "thursday": {
+                        "fromTime": "00:00",
+                        "toTime": "24:00"
+                    },
+                    "friday": {
+                        "fromTime": "00:00",
+                        "toTime": "24:00"
+                    },
+                    "saturday": {
+                        "fromTime": "00:00",
+                        "toTime": "24:00"
+                    },
+                    "sunday": {
+                        "fromTime": "00:00",
+                        "toTime": "24:00"
+                    },
+                    "holiday": {
+                        "fromTime": "00:00",
+                        "toTime": "24:00"
+                    }
+                }
+            },
+            "timeTableOffice": {
+                "email": "DBS.Fahrplan.NordrheinWestfalen@deutschebahn.com",
+                "name": "Köln"
+            },
+            "szentrale": {
+                "number": 15,
+                "publicPhoneNumber": "0203/30171055",
+                "name": "Duisburg Hbf"
+            },
+            "stationManagement": {
+                "number": 45,
+                "name": "Düsseldorf"
+            },
+            "evaNumbers": [
+                {
+                    "number": 8000001,
+                    "geographicCoordinates": {
+                        "type": "Point",
+                        "coordinates": [
+                            6.091499,
+                            50.7678
+                        ]
+                    },
+                    "isMain": true
+                }
+            ],
+            "ril100Identifiers": [
+                {
+                    "rilIdentifier": "KA",
+                    "isMain": true,
+                    "hasSteamPermission": true,
+                    "geographicCoordinates": {
+                        "type": "Point",
+                        "coordinates": [
+                            6.091499,
+                            50.7678
+                        ]
+                    }
+                }
+            ],
+            "productLine": {
+                "productLine": "Knotenbahnhof",
+                "segment": "Großstadtknoten"
+            }
+        },`
+https://api.deutschebahn.com/stada/v2/stations
+
+
 
 # 04 Open Data ÖPNV
 von Thorben
