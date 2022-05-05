@@ -242,13 +242,13 @@ http://openservice-test.vrr.de/static03/XML_ADDINFO_REQUEST?outputFormat=XML&fit
 https://openservice-test.vrr.de/static03/XML_DM_REQUEST?place_dm=Gelsenkirchen&placeState_dm=empty&type_dm=stop&name_dm=Hbf
 ![image](https://user-images.githubusercontent.com/34376440/165908989-15e1fac3-81d8-491e-ba50-9b56404622d2.png)
 
-### Kategorien
+## Kategorien
 Es lassen sich Infos zu folgenden Punkten ermitteln:
 Datum & Uhrzeit, Haltepunkte, Linien, Stops, Routen, Pendlerfahrplan, Abfahrtsmonitor, Aushangfahrplan, aktuelle Meldungen
 
-### Schwierigkeiten
+## Schwierigkeiten
 Muss über bereitgestellten Test-Server ausgeführt werden
 Lösung: Daten regelmäßig in DB schreiben und von dort abrufen
 
-### Schnittstellen-Dokumentation
+## Schnittstellen-Dokumentation
 https://www.opendata-oepnv.de/fileadmin/Dokumentationen_etc/VRR/VRR_20181119_Dokumentation_XML_Schnittstelle_V1.3.pdf
