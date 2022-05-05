@@ -28,9 +28,13 @@ Lessons Learned:
 # 2022-05-05:
 * Plan zu heute: APIs angucken (vielversprechende rausnehmen, rausfiltern) / NestJS und Angular Tutorial
 * Technische Rückfragen aus Tutorial
-* API-Calls aus dem Backend (um Daten in richtige Struktur zu bringen) angucken
+* API-Calls aus dem Backend (um Daten in richtige Struktur zu bringen) angucken:
+<img width="732" alt="image" src="https://user-images.githubusercontent.com/50337362/167000149-93afe746-0566-4644-8ec5-08c017122de3.png">
+<img width="153" alt="image" src="https://user-images.githubusercontent.com/50337362/167000252-0477b1b3-cdba-4c37-9043-f138019676cc.png">
 * Wie viele aller Bahnhöfe haben WLAN, Fahrradstellplätze
 * Filterknopf: Welche Bahnhöfe haben Behindertengerechte Eingänge?
 * Automatisierte / Terminierte Abfragen
 * Erste Ideen für Charts darstellen über Angular-Google-Charts:
 <img width="821" alt="image" src="https://user-images.githubusercontent.com/50337362/166998896-94421bb4-f857-4397-8e8c-94a9dfa178f2.png">
+<img width="456" alt="image" src="https://user-images.githubusercontent.com/50337362/167000551-199dcff8-b440-44bd-a66e-5caa7cc0bd1f.png">
+<img width="366" alt="image" src="https://user-images.githubusercontent.com/50337362/167000712-8303accd-163b-47b6-b7b5-556d38322b3b.png">
