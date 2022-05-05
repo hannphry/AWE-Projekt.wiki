@@ -31,6 +31,7 @@ Lessons Learned:
 * API-Calls aus dem Backend (um Daten in richtige Struktur zu bringen) angucken:
 <img width="732" alt="image" src="https://user-images.githubusercontent.com/50337362/167000149-93afe746-0566-4644-8ec5-08c017122de3.png">
 <img width="153" alt="image" src="https://user-images.githubusercontent.com/50337362/167000252-0477b1b3-cdba-4c37-9043-f138019676cc.png">
+-------------------
 * Wie viele aller Bahnhöfe haben WLAN, Fahrradstellplätze
 * Filterknopf: Welche Bahnhöfe haben Behindertengerechte Eingänge?
 * Automatisierte / Terminierte Abfragen
