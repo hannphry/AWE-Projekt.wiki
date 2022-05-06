@@ -55,3 +55,4 @@ Plan morgen:
 * 'mongoose' installieren => npm i mongoose
 * Bahnhof-Schema festlegen
 * npm i @nestjs/mongoose
+* Vielleicht Schienen zeichnen und nennen mit Ideen, die wir hatten, aber nix geworden sind
