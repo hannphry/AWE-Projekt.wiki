@@ -56,3 +56,4 @@ Plan morgen:
 * Bahnhof-Schema festlegen
 * npm i @nestjs/mongoose
 * Vielleicht Schienen zeichnen und nennen mit Ideen, die wir hatten, aber nix geworden sind
+* Erstes Station-Schemata erstellt, und aus den StaDa 1000 Einträge in die Datenbank geschrieben
