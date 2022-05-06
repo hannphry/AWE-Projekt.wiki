@@ -48,3 +48,10 @@ Plan morgen:
 * Datenbank aufsetzen
 * Ideen für Datenstrukturen sammeln, welche Themenblöcke
 * Erste Daten in die Datenbank schreiben
+
+# 2022-05-06:
+* Add current IP-Adress to List Entry
+* Neuen User für DB-Verbindung hinzufügen
+* 'mongoose' installieren => npm i mongoose
+* Bahnhof-Schema festlegen
+* npm i @nestjs/mongoose
