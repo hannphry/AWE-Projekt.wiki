@@ -253,3 +253,13 @@ Lösung: Daten regelmäßig in DB schreiben und von dort abrufen
 
 ## Schnittstellen-Dokumentation
 https://www.opendata-oepnv.de/fileadmin/Dokumentationen_etc/VRR/VRR_20181119_Dokumentation_XML_Schnittstelle_V1.3.pdf
+
+# Anfrage DB API Marketplace
+
+Sehr geehrtes DB API Marketplace-Team,
+
+wir sind eine Studiengruppe der Wirtschaftsinformatik aus dem Münsterland und haben in dem laufenden Semester das Projekt bekommen mittels OpenData-Quellen ein Dashboard zu entwickeln. Die Projektarbeit erstreckt sich dabei auf das 4. Semester und eine Abgabe wird Anfang Juli fällig sein.
+
+Unser Interesse ist dabei auf die OpenData-Webseite der Deutsche Bahn gefallen, da wir eine Auswertung der Deutschen Bahn sehr spannend finden und uns einige interessante Darstellungen erhoffen. Wir haben leider auch bemerkt, dass sich die Seite derzeit in einer Umstrukturierung befindet, aber der neue DB API Marketplace für das 2. Quartal 2022 angekündigt wurde.
+
+Daher unsere Frage, ob Sie uns da einen genaueren Termin nennen oder wenn möglich bestenfalls sogar einen Zugang zur Verfügung stellen könnten?
