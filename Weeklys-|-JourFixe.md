@@ -57,3 +57,7 @@ Plan morgen:
 * npm i @nestjs/mongoose
 * Vielleicht Schienen zeichnen und nennen mit Ideen, die wir hatten, aber nix geworden sind
 * Erstes Station-Schemata erstellt, und aus den StaDa 1000 Einträge in die Datenbank geschrieben
+
+
+# 2022-05-11
+* https://www.spiegel.de/auto/deutsche-bahn-zuege-immer-oefter-verspaetet-a-482fe9c9-fd24-4d31-9c54-f73c76f07b76
