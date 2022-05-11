@@ -59,5 +59,9 @@ Plan morgen:
 * Erstes Station-Schemata erstellt, und aus den StaDa 1000 Einträge in die Datenbank geschrieben
 
 
-# 2022-05-11
+# 2022-05-11:
 * https://www.spiegel.de/auto/deutsche-bahn-zuege-immer-oefter-verspaetet-a-482fe9c9-fd24-4d31-9c54-f73c76f07b76
+
+Unbedingt auf die Themen einigen:
+1. Auswertungen der Bahnhöfe (Preisklassen, behindertengerecht, Parkplätze, Fahrradparkplätze, ÖPNV-Anschluss)
+2. Aktuelle Meldungen (Stichworte suchen: Wörter (Gefahr, Verspätung, Bauarbeiten), Anzahl Meldungen zu Tageszeitpunkten, Welche Linie hat die meisten Störungen, Wann werden meisten Meldungen ungültig?)
