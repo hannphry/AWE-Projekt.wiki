@@ -63,5 +63,7 @@ Plan morgen:
 * https://www.spiegel.de/auto/deutsche-bahn-zuege-immer-oefter-verspaetet-a-482fe9c9-fd24-4d31-9c54-f73c76f07b76
 
 Unbedingt auf die Themen einigen:
-1. Auswertungen der Bahnhöfe (Preisklassen, behindertengerecht, Parkplätze, Fahrradparkplätze, ÖPNV-Anschluss)
-2. Aktuelle Meldungen (Stichworte suchen: Wörter (Gefahr, Verspätung, Bauarbeiten), Anzahl Meldungen zu Tageszeitpunkten, Welche Linie hat die meisten Störungen, Wann werden meisten Meldungen ungültig?)
+1. **Auswertungen** der Bahnhöfe | Stations (Preisklassen, behindertengerecht, Parkplätze, Fahrradparkplätze, ÖPNV-Anschluss, Wieviele Stationen sind in welchen Bundesländern?) Hannes
+2. **Aktuelle Meldungen** | OpenData ÖPNV (Stichworte suchen: Wörter (Gefahr, Verspätung, Bauarbeiten), Anzahl Meldungen zu Tageszeitpunkten, Welche Linie hat die meisten Störungen, Wann werden meisten Meldungen ungültig?) Thorben
+3. **Verspätungen** | Timetables (Welche Linie, bzw. welcher Bahnhof hat die meisten Verspätungen an welchem Wochentag, Wieviele sind unter 5, 10 ,30,60 min?, Irgendwas mit der Category?) MaxDerLachs
+4. **Streckeninteraktionen** (Länge von ICE, Regio usw. Bahnen ermitteln, Wieviele Strecken kreuzen die Berlin-Ost Haltestelle?, Wie oft hält man auf einer Strecke?) Hendrik
