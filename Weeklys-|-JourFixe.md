@@ -70,43 +70,43 @@ Unbedingt auf die Themen einigen:
 
 
 # 2022-05-18:
-* Hendrik: Streckeninteraktionen
+## Hendrik: Streckeninteraktionen
 - Mögliche Datensätze: Bahnübergänge (Interpretationsschwierigkeiten von einigen Metadaten), Streckenkurzbezeichnung konnte nicht mit Fahrplan-API verbunden werden, noch einige Schwierigkeiten
 - Fahrplan API: Arrivals, Departures, JourneyDetails am interessantesten
 - Schwierigkeiten: 
- * Entfernung zwischen Bahnhöfen
- * Vernünftige, nutzbare Datentypen entwickeln => mögliche Aufgabe für's Plenum
+* Entfernung zwischen Bahnhöfen
+* Vernünftige, nutzbare Datentypen entwickeln => mögliche Aufgabe für's Plenum
 - Ideen: 
-> Google Timeline nutzen
-> Einen Bahnhof auswählen: Wie komme ich in x-Stationen wo hin? Ausschließen der Stationen
-> Umstiegsmöglichkeiten einer Stations (auf Gleis 3 ginge es dahin, auf Gleis 14 dahin usw.)
-> Streckenlänge pro Bundesland
-> Welche Züge fahren von welchem Bahnhof ab (IC, ICE, usw.)
-> Abbildung einer Strecke durch Kartenmarkierungen
-> Welcher Zug kommt, welcher fährt
+* Google Timeline nutzen
+* Einen Bahnhof auswählen: Wie komme ich in x-Stationen wo hin? Ausschließen der Stationen
+* Umstiegsmöglichkeiten einer Stations (auf Gleis 3 ginge es dahin, auf Gleis 14 dahin usw.)
+* Streckenlänge pro Bundesland
+* Welche Züge fahren von welchem Bahnhof ab (IC, ICE, usw.)
+* Abbildung einer Strecke durch Kartenmarkierungen
+* Welcher Zug kommt, welcher fährt
 
-* Thorben: Aktuelle Meldungen
+## Thorben: Aktuelle Meldungen
 - Unterschieden zwischen verschiedenen Types (Priorität, Beeinflusst Fahrplan, welche Meldung (Bauarbeiten, Verspätungen, usw.), Subtitle und Subject ganz interessant, concerned Lines vielleicht)
 - Ideen:
-> Oben eine Leiste von Zahlen, rechts zwei Charts, link News-Slider
-> Aktuelle Nachrichten
-> Wieviele Störungen gibt es aktuell
-> Prioritätsaufteilung zwischen Balken- und Tortendiagramm
-> Durchschnittliche Dauer einer Verspätung bzw. Meldung
-> Wie viele Störungen betreffen den Fahrplan
+* Oben eine Leiste von Zahlen, rechts zwei Charts, link News-Slider
+* Aktuelle Nachrichten
+* Wieviele Störungen gibt es aktuell
+* Prioritätsaufteilung zwischen Balken- und Tortendiagramm
+* Durchschnittliche Dauer einer Verspätung bzw. Meldung
+* Wie viele Störungen betreffen den Fahrplan
 - Problem: Welche ChartTypes können auf welche Google Charts angewendet werden
 
-* Hannes: Auswertungen der Bahnhöfe
+## Hannes: Auswertungen der Bahnhöfe
 - Verschiedenen Kategorien (Preisklassen, behinderterngerecht, Parkplätze, Fahrradparkplätze,...)
 - Schwierigkeiten die Daten in Klassen aufzuteilen (Preisklassen hat gut funktioniert) -> immer nur boolean ist schlecht im Diagramm abzubilden
 - 4197 Bahnhöfe in der DB
 - Klassierung der Bahnhöfe in Bundesländer
 - Bereits erste Daten programmatisch in Charts dargestellt
 - Erste Visualisierungsidee:
-> Zusammenhang zwischen Anzahl an Stationen pro Bundesland und ÖPNV-Anschlüssen an den Stationen
-> Preisklassen und Taxi-Ranks und 24/7 Service
-> Taxi Ranks vs Mietautos Klassierung nach type (z.B. Knotenbahnhof) (vielleicht nach Fotos von Typen suchen, dann Schnee finden und überleitung zu Klimaschutz und Fahrradfahren)
-> Parkplätze und Fahrradparkplätze (im Zusammenhang mit stationManagement, oder anderen Attributen)
-> Behindertengerechte Stationen, lässt sich ein Muster erkennen? Vielleicht Statistiken mit Bundesland vergleichen, Anzahl Personen, die was benötigen vs. was es gibt
+* Zusammenhang zwischen Anzahl an Stationen pro Bundesland und ÖPNV-Anschlüssen an den Stationen
+* Preisklassen und Taxi-Ranks und 24/7 Service
+* Taxi Ranks vs Mietautos Klassierung nach type (z.B. Knotenbahnhof) (vielleicht nach Fotos von Typen suchen, dann Schnee finden und überleitung zu Klimaschutz und Fahrradfahren)
+* Parkplätze und Fahrradparkplätze (im Zusammenhang mit stationManagement, oder anderen Attributen)
+* Behindertengerechte Stationen, lässt sich ein Muster erkennen? Vielleicht Statistiken mit Bundesland vergleichen, Anzahl Personen, die was benötigen vs. was es gibt
 
 * Datenbankummünzung muss nicht zwingend erfüllt sein, wir können aus dem Backend auch direkt eine API anzapfen
