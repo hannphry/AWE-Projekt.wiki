@@ -74,7 +74,7 @@ Unbedingt auf die Themen einigen:
 - Mögliche Datensätze: Bahnübergänge (Interpretationsschwierigkeiten von einigen Metadaten), Streckenkurzbezeichnung konnte nicht mit Fahrplan-API verbunden werden, noch einige Schwierigkeiten
 - Fahrplan API: Arrivals, Departures, JourneyDetails am interessantesten
 - Schwierigkeiten: 
->>  Entfernung zwischen Bahnhöfen
+* * Entfernung zwischen Bahnhöfen
 >> Vernünftige, nutzbare Datentypen entwickeln => mögliche Aufgabe für's Plenum
 - Ideen: 
 > Google Timeline nutzen
