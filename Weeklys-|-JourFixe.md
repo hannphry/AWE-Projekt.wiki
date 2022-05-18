@@ -70,7 +70,7 @@ Unbedingt auf die Themen einigen:
 
 
 # 2022-05-18:
-## Hendrik: Streckeninteraktionen
+Hendrik: Streckeninteraktionen
 - Mögliche Datensätze: Bahnübergänge (Interpretationsschwierigkeiten von einigen Metadaten), Streckenkurzbezeichnung konnte nicht mit Fahrplan-API verbunden werden, noch einige Schwierigkeiten
 - Fahrplan API: Arrivals, Departures, JourneyDetails am interessantesten
 > Schwierigkeiten: 
