@@ -110,6 +110,6 @@ Unbedingt auf die Themen einigen:
 * Behindertengerechte Stationen, lässt sich ein Muster erkennen? Vielleicht Statistiken mit Bundesland vergleichen, Anzahl Personen, die was benötigen vs. was es gibt
 
 * Datenbankummünzung muss nicht zwingend erfüllt sein, wir können aus dem Backend auch direkt eine API anzapfen
-***
+**
 * Bereits erste Implementierung der Google Charts mit Verbindung zum Backend
 * Aufbau der ersten Startseite mit Absprung zu den verschiedenen Dashboard-Bereichen
