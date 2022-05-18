@@ -96,4 +96,17 @@ Unbedingt auf die Themen einigen:
 > Wie viele Störungen betreffen den Fahrplan
 - Problem: Welche ChartTypes können auf welche Google Charts angewendet werden
 
+* Hannes: Auswertungen der Bahnhöfe
+- Verschiedenen Kategorien (Preisklassen, behinderterngerecht, Parkplätze, Fahrradparkplätze,...)
+- Schwierigkeiten die Daten in Klassen aufzuteilen (Preisklassen hat gut funktioniert) -> immer nur boolean ist schlecht im Diagramm abzubilden
+- 4197 Bahnhöfe in der DB
+- Klassierung der Bahnhöfe in Bundesländer
+- Bereits erste Daten programmatisch in Charts dargestellt
+- Erste Visualisierungsidee:
+> Zusammenhang zwischen Anzahl an Stationen pro Bundesland und ÖPNV-Anschlüssen an den Stationen
+> Preisklassen und Taxi-Ranks und 24/7 Service
+> Taxi Ranks vs Mietautos Klassierung nach type (z.B. Knotenbahnhof) (vielleicht nach Fotos von Typen suchen, dann Schnee finden und überleitung zu Klimaschutz und Fahrradfahren)
+> Parkplätze und Fahrradparkplätze (im Zusammenhang mit stationManagement, oder anderen Attributen)
+> Behindertengerechte Stationen, lässt sich ein Muster erkennen? Vielleicht Statistiken mit Bundesland vergleichen, Anzahl Personen, die was benötigen vs. was es gibt
+
 * Datenbankummünzung muss nicht zwingend erfüllt sein, wir können aus dem Backend auch direkt eine API anzapfen
