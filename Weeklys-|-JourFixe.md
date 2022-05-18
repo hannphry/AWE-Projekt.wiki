@@ -73,10 +73,10 @@ Unbedingt auf die Themen einigen:
 ## Hendrik: Streckeninteraktionen
 - Mögliche Datensätze: Bahnübergänge (Interpretationsschwierigkeiten von einigen Metadaten), Streckenkurzbezeichnung konnte nicht mit Fahrplan-API verbunden werden, noch einige Schwierigkeiten
 - Fahrplan API: Arrivals, Departures, JourneyDetails am interessantesten
-Schwierigkeiten: 
+> Schwierigkeiten: 
 * Entfernung zwischen Bahnhöfen
 * Vernünftige, nutzbare Datentypen entwickeln => mögliche Aufgabe für's Plenum
-Ideen: 
+> Ideen: 
 * Google Timeline nutzen
 * Einen Bahnhof auswählen: Wie komme ich in x-Stationen wo hin? Ausschließen der Stationen
 * Umstiegsmöglichkeiten einer Stations (auf Gleis 3 ginge es dahin, auf Gleis 14 dahin usw.)
@@ -87,14 +87,14 @@ Ideen:
 
 ## Thorben: Aktuelle Meldungen
 - Unterschieden zwischen verschiedenen Types (Priorität, Beeinflusst Fahrplan, welche Meldung (Bauarbeiten, Verspätungen, usw.), Subtitle und Subject ganz interessant, concerned Lines vielleicht)
-Ideen:
+> Ideen:
 * Oben eine Leiste von Zahlen, rechts zwei Charts, link News-Slider
 * Aktuelle Nachrichten
 * Wieviele Störungen gibt es aktuell
 * Prioritätsaufteilung zwischen Balken- und Tortendiagramm
 * Durchschnittliche Dauer einer Verspätung bzw. Meldung
 * Wie viele Störungen betreffen den Fahrplan
-Problem: Welche ChartTypes können auf welche Google Charts angewendet werden
+> Problem: Welche ChartTypes können auf welche Google Charts angewendet werden
 
 ## Hannes: Auswertungen der Bahnhöfe
 - Verschiedenen Kategorien (Preisklassen, behinderterngerecht, Parkplätze, Fahrradparkplätze,...)
@@ -102,7 +102,7 @@ Problem: Welche ChartTypes können auf welche Google Charts angewendet werden
 - 4197 Bahnhöfe in der DB
 - Klassierung der Bahnhöfe in Bundesländer
 - Bereits erste Daten programmatisch in Charts dargestellt
-Erste Visualisierungsidee:
+> Erste Visualisierungsidee:
 * Zusammenhang zwischen Anzahl an Stationen pro Bundesland und ÖPNV-Anschlüssen an den Stationen
 * Preisklassen und Taxi-Ranks und 24/7 Service
 * Taxi Ranks vs Mietautos Klassierung nach type (z.B. Knotenbahnhof) (vielleicht nach Fotos von Typen suchen, dann Schnee finden und überleitung zu Klimaschutz und Fahrradfahren)
