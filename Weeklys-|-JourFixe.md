@@ -118,3 +118,7 @@ Erste Visualisierungsidee:
 ***
 * Bereits erste Implementierung der Google Charts mit Verbindung zum Backend
 * Aufbau der ersten Startseite mit Absprung zu den verschiedenen Dashboard-Bereichen
+
+
+# 2022-05-25:
+* Ausgefallen, weil mehr Zeit für Fortschritt mit den Daten benötigt wird (+ Feiertag)
