@@ -7,7 +7,6 @@
 # 2022-05-26:
 - Aufbau des Dashboards bis jetzt so geplant:
 ![Bild-3](https://user-images.githubusercontent.com/50337362/170417083-7d7ead3c-9e61-4d85-80c3-88e236d63aa4.jpg)
-- Die Bahnhöfe Seite kann als Vorlage für die anderen Seiten gesehen werden
 
 # 2022-05-30:
 Was fehlt noch?
