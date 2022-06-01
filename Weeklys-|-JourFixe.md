@@ -135,3 +135,4 @@ Hannes:
 
 
 > Wie wurde welches Thema angegangen? (Graphen, APIs, Darstellung, Besonderheiten) => Einzeldokus
+> Farbgebung anpassen, damit auf weiße Schrift gesetzt werden kann
