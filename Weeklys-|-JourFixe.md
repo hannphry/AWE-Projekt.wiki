@@ -122,3 +122,13 @@ Erste Visualisierungsidee:
 
 # 2022-05-25:
 * Ausgefallen, weil mehr Zeit für Fortschritt mit den Daten benötigt wird (+ Feiertag)
+
+# 2022-06-01:
+Thorben:
+* 
+Hendrik:
+* 
+Max:
+* 
+Hannes:
+* 
