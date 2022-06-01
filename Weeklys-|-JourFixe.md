@@ -125,7 +125,10 @@ Erste Visualisierungsidee:
 
 # 2022-06-01:
 Thorben:
-* 
+* Route funktioniert und es wird eine neue Collection in der DB angelegt, aber die Datenbank wird noch nicht gefüllt.
+* verschiedene Konsolenausgaben zeigen, dass es wahrscheinlich an der Art und Weise der Http-Request liegt.
+* Hier müssen evtl. noch weiter Parameter separat übergeben werden oder die URL der API muss umcodiert werden.
+* Fehlerbehebung bis Freitag zum nächsten Vorlesungstermin.
 Hendrik:
 * 
 Max:
