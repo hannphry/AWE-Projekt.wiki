@@ -132,3 +132,6 @@ Max:
 * 
 Hannes:
 * 
+
+
+> Wie wurde welches Thema angegangen? (Graphen, APIs, Darstellung, Besonderheiten) => Einzeldokus
