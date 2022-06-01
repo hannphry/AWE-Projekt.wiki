@@ -136,3 +136,8 @@ Hannes:
 
 > Wie wurde welches Thema angegangen? (Graphen, APIs, Darstellung, Besonderheiten) => Einzeldokus
 > Farbgebung anpassen, damit auf weiße Schrift gesetzt werden kann
+
+
+Challenge 1:
+- Max' XML-API in ein JSON-Format bringen
+- npm i fast-xml-parser
