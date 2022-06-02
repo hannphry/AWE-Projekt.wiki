@@ -22,3 +22,8 @@ Ergebnis von der API:
 
 - Eine Strecke auswählen
 3. Mit ID einer Fahrt aus den Arrivals die gesamte Strecke anschauen
+
+
+
+- Große Schwierigkeit: Daten der DB-API bearbeiten und filtern, dann das bearbeitete dem frontend zurückgeben
+![image](https://user-images.githubusercontent.com/50337362/171675593-32b26859-ec80-4f48-a74f-0799179ae4a4.png)
