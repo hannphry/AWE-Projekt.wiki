@@ -23,3 +23,12 @@ Was haben wir bereits geschafft?
 - Pastell-Farbverläufe und Schemata für Themen
 - Kleine Animationen Optimierungen
 - Bahnhöfe als Orientierung für die anderen Themen
+
+# 2022-06-02:
+Was steht alles neben dem aus 2022-05-30?
+- Aufbau der Startseite
+- Hinzufügen einer seitlichen Navigationsleiste
+- Permanente Leiste bei Ansicht einzelner Themen
+- Einblendbare Leiste als Burger-Menu auf der Startseite
+- GUI ist ungefähr zu 90% erledigt (bei Problemen mit Datenverarbeitung, kann der Fokus von GUI genommen werden zur Zeitsparung)
+- Weitere Datenstrukturen für z.B. Timetables folgen die nächsten Tage (Vergangenheitsdaten)
