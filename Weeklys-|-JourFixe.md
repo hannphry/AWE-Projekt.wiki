@@ -131,14 +131,23 @@ Thorben:
 * Fehlerbehebung bis Freitag zum nächsten Vorlesungstermin.
 
 Hendrik:
-* 
+* Muss leider einige Graphen aussortieren, für die eine Kreditkarte benötigt wird (aufgrund von Kommunikation mit Google-API)
+* 02.06.2022 weiterer Termin, gucken sich im Detail die Attribute der API an, um Datenkonzept zu entwickeln
+
 Max:
-* 
+* An verschiedenen API-Calls der timetables-API gearbeitet
+* Schwierigkeit: Format ist XML - kein JSON => wie in TypeScript damit arbeiten?
+
 Hannes:
-* 
+* Pusht am 02.06. nochmal den aktuellsten Stand im frontend und backend
+* GUI verfeinert und verbessert (siehe Aktueller Stand 2022-05-26)
+* Weiter Seiten im Dashboard anzeigen (Unsere Daten, unsere APIs, unser Wiki, usw.)
+* Burger Menu auf der Startseite
+* Auf Themenseiten seitliche Navigationsleiste
+* Viele Kleinigkeiten gefixt was css angeht, um zukünftige Probleme, bei Bearbeitung von Themen zu vermeiden
 
-
-> Wie wurde welches Thema angegangen? (Graphen, APIs, Darstellung, Besonderheiten) => Einzeldokus
+Weitere Ideen für unser WIKI:
+> Wie wurde welches Thema angegangen? (Graphen, APIs, Darstellung, Besonderheiten) => Einzel-Dokumentationen
 > Farbgebung anpassen, damit auf weiße Schrift gesetzt werden kann
 
 
