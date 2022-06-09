@@ -154,3 +154,15 @@ Weitere Ideen für unser WIKI:
 Challenge 1:
 - Max' XML-API in ein JSON-Format bringen
 - npm i fast-xml-parser
+
+
+#2022-07-09:
+Meeting mit Kruse:
+Ansätze
+Vorgehensweisen
+Was war nervig / Herausforderungen:
+- Anzahl Aufrufe pro Tag
+- Schwierigkeiten mit Vergangenheitsdaten
+- Restriktionen
+
+Korrelation Anzahl offener Stellen & Verspätungen, Baustellen, leere Waggons
