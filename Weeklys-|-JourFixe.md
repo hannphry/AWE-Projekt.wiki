@@ -156,6 +156,9 @@ Challenge 1:
 - npm i fast-xml-parser
 
 
+***
+
+
 #2022-06-09:
 Meeting mit Kruse:
 Ansätze
@@ -166,6 +169,9 @@ Was war nervig / Herausforderungen:
 - Restriktionen
 
 Korrelation Anzahl offener Stellen & Verspätungen, Baustellen, leere Waggons
+
+
+***
 
 
 #2022-06-15:
