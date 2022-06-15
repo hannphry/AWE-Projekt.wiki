@@ -156,7 +156,7 @@ Challenge 1:
 - npm i fast-xml-parser
 
 
-#2022-07-09:
+#2022-06-09:
 Meeting mit Kruse:
 Ansätze
 Vorgehensweisen
@@ -166,3 +166,13 @@ Was war nervig / Herausforderungen:
 - Restriktionen
 
 Korrelation Anzahl offener Stellen & Verspätungen, Baustellen, leere Waggons
+
+
+#2022-06-15:
+JourFixe Hendrik und Hannes
+
+Vorstellung announcements im backend:
+- interface für eine Störungsmeldung steht
+- API-Call funktioniert
+- Bereinigung der DB-Daten findet statt
+- Schreiben der bereinigten DB-API-Daten in die Datenbank
