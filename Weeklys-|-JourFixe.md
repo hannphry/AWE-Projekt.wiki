@@ -186,5 +186,9 @@ Hendrik:
 - Departure Board einer Station soll angezeigt werden (abhängig von der Stations ID)
 - möchte noch Date-Picker einbauen -> funktioniert noch nicht
 - weitere Überlegungen zu fehlenden Grafen stehen noch an
+![image](https://user-images.githubusercontent.com/50337362/175096496-5ad2b713-72c1-4af0-ade1-b149b1284393.png)
+- Erste Grafik kann dargestellt werden
+- Technischer Fortschritt wurde gemacht
+- Anzeige des DepartureBoards einer Station, StationId und Datum (Daten aus DropDownListe 1 und DatePicker)
 
 Hannes:
