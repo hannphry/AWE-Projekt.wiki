@@ -115,7 +115,7 @@ Erste Visualisierungsidee:
 * Behindertengerechte Stationen, lässt sich ein Muster erkennen? Vielleicht Statistiken mit Bundesland vergleichen, Anzahl Personen, die was benötigen vs. was es gibt
 
 * Datenbankummünzung muss nicht zwingend erfüllt sein, wir können aus dem Backend auch direkt eine API anzapfen
-***
+
 * Bereits erste Implementierung der Google Charts mit Verbindung zum Backend
 * Aufbau der ersten Startseite mit Absprung zu den verschiedenen Dashboard-Bereichen
 
@@ -156,9 +156,6 @@ Challenge 1:
 - npm i fast-xml-parser
 
 
-***
-
-
 #2022-06-09:
 Meeting mit Kruse:
 Ansätze
@@ -169,9 +166,6 @@ Was war nervig / Herausforderungen:
 - Restriktionen
 
 Korrelation Anzahl offener Stellen & Verspätungen, Baustellen, leere Waggons
-
-
-***
 
 
 #2022-06-15:
