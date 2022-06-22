@@ -191,4 +191,17 @@ Hendrik:
 - Technischer Fortschritt wurde gemacht
 - Anzeige des DepartureBoards einer Station, StationId und Datum (Daten aus DropDownListe 1 und DatePicker)
 
+- Suche: /location/[Suchbegriff]: Einfach mit Suchbegriff ansprechen und dann direkt im Frontend die ersten 5 Treffer anzeigen
+Ablauf: 
+<img width="911" alt="image" src="https://user-images.githubusercontent.com/50337362/175100967-ea7ef211-f94a-493d-bf06-cc759e3220df.png">
+
+
+Thorben:
+- Fehlerbehebungen im Backend
+- Nächste Schritte: Frontend entwickeln, Graphen raussuchen
+- Frage: Was mit den undefined concernedLines machen?
+- Möglichkeiten: DropDown
+- Ziel: Bis nächstes Week-Up oder nächste Vorlesung ersten Schub umsetzen und somit die ersten 3 Graphen aber anbieten.
+- Befürchtung: Datengrundlage zu dünn
+
 Hannes:
