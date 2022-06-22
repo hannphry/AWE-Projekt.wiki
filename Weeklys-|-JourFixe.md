@@ -182,3 +182,15 @@ Vorstellung announcements im backend:
 - API-Call funktioniert
 - Bereinigung der DB-Daten findet statt
 - Schreiben der bereinigten DB-API-Daten in die Datenbank
+
+#2022-06-22:
+
+Hendrik:
+- Drop-Down mit Bahnhofsauswahl funktioniert
+- Ersten beiden Grafiken werden abhängig von der Drop-Down Auswahl neu geladen und angezeigt
+- Verlaufschart für Stationen die ab bestimmten Bahnhof angefahren werden können
+- Departure Board einer Station soll angezeigt werden (abhängig von der Stations ID)
+- möchte noch Date-Picker einbauen -> funktioniert noch nicht
+- weitere Überlegungen zu fehlenden Grafen stehen noch an
+
+Hannes:
