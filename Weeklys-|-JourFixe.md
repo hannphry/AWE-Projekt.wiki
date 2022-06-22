@@ -218,3 +218,5 @@ Hannes:
 
 Max: 
 - Ausfall weil Krank
+
+Fazit: GitHub und Branches und Merges sind komisch und wir verstehen's nicht
