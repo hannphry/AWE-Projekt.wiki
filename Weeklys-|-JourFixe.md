@@ -159,7 +159,8 @@ Challenge 1:
 # 2022-06-09:
 Meeting mit Kruse:
 
-Hannes ist auf Mallorca
+Hannes nimmt von Mallorca aus teil
+
 Ansätze
 Vorgehensweisen
 Was war nervig / Herausforderungen:
