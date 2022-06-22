@@ -158,6 +158,7 @@ Challenge 1:
 
 # 2022-06-09:
 Meeting mit Kruse:
+
 Hannes ist auf Mallorca
 Ansätze
 Vorgehensweisen
@@ -173,6 +174,7 @@ Korrelation Anzahl offener Stellen & Verspätungen, Baustellen, leere Waggons
 JourFixe Hendrik und Hannes
 
 Thorben ist im Urlaub
+
 Vorstellung announcements im backend:
 - interface für eine Störungsmeldung steht
 - API-Call funktioniert
