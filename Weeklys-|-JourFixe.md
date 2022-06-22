@@ -205,3 +205,11 @@ Thorben:
 - Befürchtung: Datengrundlage zu dünn
 
 Hannes:
+- Genereller Aufbau der einzelnen Seiten wurde geändert
+- Platz wurde geschaffen für DropDowns, DatePicker und Eingabefelder über den Graphen für z.B. Streckeninteraktionen oder die Aktuellen Meldungen
+![image](https://user-images.githubusercontent.com/50337362/175107904-1879620c-b8f1-42c5-9306-b9fec54527fc.png)
+- Außerdem wurden die Farbgebungen angepasst:
+![image](https://user-images.githubusercontent.com/50337362/175107927-9aec1fb9-4530-43b2-bd88-d29b964a652e.png)
+
+Max: 
+- Ausfall weil Krank
