@@ -235,8 +235,7 @@ Thorben:
 - DropDowns zur Zeit noch keine Idee für
 
 - Die Kennzahlen links sollen eigentlich mit den Graphen verbunden sein => noch anpassen
-- Farben der Kennzahlen zu den Graphen packen
-- Kennzahl auf Startseite fehlt noch
+- Farben der Kennzahlen zu den Graphen passend machen
 
 Hendrik:
 - Abfahrtstabelle hängt mit zwei API-Calls zusammen
@@ -245,3 +244,11 @@ Hendrik:
 - Css noch etwas unzufriedenstellend
 - Bahnhofsauswahl: Icon und Placeholder noch mit rein nehmen
 - Bis jetzt guten Fortschritt gemacht, eine Grafik fehlt noch
+
+Hannes:
+- hat einer Hoverfunktion für die Kennzahlen und Graphen eingebaut
+- hat seine Graphen verschönert und farblich angepasst
+- hat seine Kennzahlen verschönert
+- Unterstützung auf Hendriks Seite, da der asynchron Daten abrufen will => funktioniert bisher nur teilweise
+- Feinschliff an allen Graphen
+- 
