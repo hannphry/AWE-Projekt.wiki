@@ -220,3 +220,28 @@ Max:
 - Ausfall weil Krank
 
 Fazit: GitHub und Branches und Merges sind komisch und wir verstehen's nicht
+
+# 2022-06-29:
+
+Thorben:
+- 3 Graphen stehen
+- Oben links: Wieviele der Meldungen beeinflussen den Fahrplan? Bei neuem Datensatz vielleicht andere Werte
+- Kennzahlen:
+- Wie viele der Meldungen mit Bauarbeiten zu tun haben
+- Wie viele der Meldungen sehr hohe Priorität haben
+- Oben rechts: Darstellung aller Meldungen (möglichen Filter noch auf Daten anwenden, um weniger zu haben)
+- Unten rechts: Dauer der Meldungen in Monaten (Gruppieren der Dauer der Meldungen)
+- Vierter Graph kann noch erledigt werden
+- DropDowns zur Zeit noch keine Idee für
+
+- Die Kennzahlen links sollen eigentlich mit den Graphen verbunden sein => noch anpassen
+- Farben der Kennzahlen zu den Graphen packen
+- Kennzahl auf Startseite fehlt noch
+
+Hendrik:
+- Abfahrtstabelle hängt mit zwei API-Calls zusammen
+- Graph noch etwas leer für Hendrik (hängt mit erster Grafik zusammen)
+- Zur Zeit noch in der Tabelle ein Asynchronitäts-Problem
+- Css noch etwas unzufriedenstellend
+- Bahnhofsauswahl: Icon und Placeholder noch mit rein nehmen
+- Bis jetzt guten Fortschritt gemacht, eine Grafik fehlt noch
