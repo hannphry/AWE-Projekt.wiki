@@ -251,4 +251,11 @@ Hannes:
 - hat seine Kennzahlen verschönert
 - Unterstützung auf Hendriks Seite, da der asynchron Daten abrufen will => funktioniert bisher nur teilweise
 - Feinschliff an allen Graphen
-- 
+
+# 2022-07-06:
+
+- Anpassungen Infotexte zu Kennzahlen
+- Design- und Farbanpassungen
+- letzte Durchsprache Präsentation
+- Aufteilung Präsentationsfolien
+- groben Fahrplan für die Live-Demo besprochen
